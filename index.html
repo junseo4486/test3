@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>안산강서고 급식정보</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ 안산강서고 급식정보</h1>
+            <p>원하는 날짜의 급식 정보를 확인하세요</p>
+        </header>
+
+        <main>
+            <div class="date-selector">
+                <label for="mealDate">날짜 선택:</label>
+                <input type="date" id="mealDate" />
+                <button id="searchBtn">급식정보 조회</button>
+            </div>
+
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>급식정보를 불러오는 중...</p>
+            </div>
+
+            <div class="meal-info" id="mealInfo">
+                <div class="meal-card" id="breakfast">
+                    <h3>🌅 조식</h3>
+                    <div class="meal-content" id="breakfastContent">
+                        <p class="no-meal">조식 정보가 없습니다.</p>
+                    </div>
+                </div>
+
+                <div class="meal-card" id="lunch">
+                    <h3>🌞 중식</h3>
+                    <div class="meal-content" id="lunchContent">
+                        <p class="no-meal">중식 정보가 없습니다.</p>
+                    </div>
+                </div>
+
+                <div class="meal-card" id="dinner">
+                    <h3>🌙 석식</h3>
+                    <div class="meal-content" id="dinnerContent">
+                        <p class="no-meal">석식 정보가 없습니다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="error-message" id="errorMessage" style="display: none;">
+                <p>❌ 급식 정보를 불러올 수 없습니다. 다시 시도해주세요.</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
